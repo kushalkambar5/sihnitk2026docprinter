@@ -25,22 +25,22 @@ export function getBaseUrl(): string {
  */
 export function generateMetadata(config: SEOConfig): Metadata {
   const baseUrl = getBaseUrl();
-  const siteName = config.siteName || 'Fun Printing';
+  const siteName = config.siteName || 'DocPrinter';
   const title = config.title 
     ? `${config.title} | ${siteName}`
     : `${siteName} - Professional Printing Services`;
   
   const description = config.description || 
-    'Fun Printing offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students.';
+    'DocPrinter offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students.';
   
   const keywords = config.keywords || 
-    'fun printing, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing';
+    'docprinter, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing';
   
   // Use provided image, or default to favicon
   // If image is a relative path, make it absolute
   const image = config.image 
     ? (config.image.startsWith('http') ? config.image : `${baseUrl}${config.image.startsWith('/') ? '' : '/'}${config.image}`)
-    : `${baseUrl}/fun-printing-printing-service-favicon.jpg`;
+    : `${baseUrl}/logo.png`;
   const url = config.url || baseUrl;
   const type = config.type || 'website';
 
@@ -144,7 +144,7 @@ export function generateLocalBusinessStructuredData(adminInfo?: {
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    name: adminInfo.name || 'Fun Printing',
+    name: adminInfo.name || 'DocPrinter',
     description: adminInfo.description || 'Professional printing services',
     url: baseUrl,
     telephone: adminInfo.phone,
@@ -193,10 +193,10 @@ export function generateOrganizationStructuredData(adminInfo?: {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: adminInfo.name || 'Fun Printing',
+    name: adminInfo.name || 'DocPrinter',
     description: adminInfo.description || 'Professional printing services',
     url: baseUrl,
-    logo: adminInfo.logo || `${baseUrl}/fun-printing-printing-service-favicon.jpg`,
+    logo: adminInfo.logo || `${baseUrl}/logo.png`,
     ...(sameAs.length > 0 && { sameAs }),
   };
 }
@@ -215,7 +215,7 @@ export function generateServiceStructuredData(serviceName: string, description: 
     description,
     provider: {
       '@type': 'Organization',
-      name: 'Fun Printing',
+      name: 'DocPrinter',
       url: baseUrl,
     },
     areaServed: {
@@ -261,7 +261,7 @@ export function generateProductStructuredData(product: {
     '@type': 'Product',
     name: product.name,
     description: product.description,
-    image: product.image || `${baseUrl}/fun-printing-printing-service-favicon.jpg`,
+    image: product.image || `${baseUrl}/logo.png`,
     ...(product.price && {
       offers: {
         '@type': 'Offer',

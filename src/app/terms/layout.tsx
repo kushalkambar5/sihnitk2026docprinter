@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { generateMetadata as generateSEOMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: 'Terms of Service - Fun Printing',
-  description: 'Read Fun Printing terms of service and conditions. Understand the terms and conditions for using our printing services.',
-  keywords: 'terms of service, terms and conditions, fun printing terms',
+  title: 'Terms of Service - DocPrinter',
+  description: 'Read DocPrinter terms of service and conditions. Understand the terms and conditions for using our printing services.',
+  keywords: 'terms of service, terms and conditions, docprinter terms',
   url: '/terms',
 });
 

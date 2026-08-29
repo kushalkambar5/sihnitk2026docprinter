@@ -25,13 +25,13 @@ export async function sendDispatchOtpEmail(
 ): Promise<boolean> {
   try {
     const mailOptions = {
-      from: process.env.EMAIL_USER || 'noreply@funprinting.store',
+      from: process.env.EMAIL_USER || 'noreply@docprinter.store',
       to: email,
       subject: `Order Verification OTP - ${orderId}`,
       html: `
         <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 0;">
           <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; border-radius: 12px 12px 0 0; text-align: center;">
-            <h1 style="color: white; margin: 0; font-size: 28px; font-weight: 700;">🖨️ FunPrinting</h1>
+            <h1 style="color: white; margin: 0; font-size: 28px; font-weight: 700;">🖨️ DocPrinter</h1>
             <p style="color: rgba(255,255,255,0.9); margin: 8px 0 0 0; font-size: 14px;">Order Verification</p>
           </div>
           
@@ -53,7 +53,7 @@ export async function sendDispatchOtpEmail(
             <div style="background: #fef3c7; border: 1px solid #f59e0b; padding: 16px; border-radius: 8px; margin: 24px 0;">
               <p style="color: #92400e; margin: 0; font-size: 13px;">
                 <strong>⚠️ Security Notice:</strong> Never share this OTP with anyone. 
-                FunPrinting staff will never ask for your OTP.
+                DocPrinter staff will never ask for your OTP.
               </p>
             </div>
           </div>
@@ -61,7 +61,7 @@ export async function sendDispatchOtpEmail(
           <div style="background: #f9fafb; padding: 20px 30px; border-radius: 0 0 12px 12px; border: 1px solid #e5e7eb; border-top: none; text-align: center;">
             <p style="color: #9ca3af; font-size: 12px; margin: 0;">
               If you didn't request this, please ignore this email.<br/>
-              © ${new Date().getFullYear()} FunPrinting. All rights reserved.
+              © ${new Date().getFullYear()} DocPrinter. All rights reserved.
             </p>
           </div>
         </div>

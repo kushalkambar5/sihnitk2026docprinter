@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
     } | null;
 
     // Normalize favicon URL
-    let faviconUrl = '/fun-printing-printing-service-favicon.jpg'; // default
+    let faviconUrl = '/logo.png'; // default
     if (adminInfo?.favicon) {
       const favicon = adminInfo.favicon.trim();
       if (favicon.startsWith('http://') || favicon.startsWith('https://')) {
@@ -40,11 +40,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
     // Use admin SEO fields if available, otherwise use defaults
     const seoConfig = {
-      title: adminInfo?.seoTitle || 'Fun Printing - Professional Printing Services',
-      description: adminInfo?.seoDescription || 'Fun Printing offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students. Order now for quick and affordable printing solutions.',
-      keywords: adminInfo?.seoKeywords || 'fun printing, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing, online printing, print online',
+      title: adminInfo?.seoTitle || 'DocPrinter - Professional Printing Services',
+      description: adminInfo?.seoDescription || 'DocPrinter offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students. Order now for quick and affordable printing solutions.',
+      keywords: adminInfo?.seoKeywords || 'docprinter, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing, online printing, print online',
       image: adminInfo?.ogImage || faviconUrl,
-      siteName: adminInfo?.name || 'Fun Printing',
+      siteName: adminInfo?.name || 'DocPrinter',
     };
 
     // Generate SEO metadata
@@ -64,16 +64,16 @@ export async function generateMetadata(): Promise<Metadata> {
     // Fallback to default metadata if there's an error
     return {
       ...generateSEOMetadata({
-        title: 'Fun Printing - Professional Printing Services',
-        description: 'Fun Printing offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students. Order now for quick and affordable printing solutions.',
-        keywords: 'fun printing, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing, online printing, print online',
-        image: '/fun-printing-printing-service-favicon.jpg',
-        siteName: 'Fun Printing',
+        title: 'DocPrinter - Professional Printing Services',
+        description: 'DocPrinter offers professional printing services including color prints, B/W prints, binding, and document templates. Fast delivery for college students. Order now for quick and affordable printing solutions.',
+        keywords: 'docprinter, printing service, print shop, document printing, color printing, B/W printing, binding service, printing templates, college printing, student printing, online printing, print online',
+        image: '/logo.png',
+        siteName: 'DocPrinter',
       }),
       icons: {
-        icon: '/fun-printing-printing-service-favicon.jpg',
-        shortcut: '/fun-printing-printing-service-favicon.jpg',
-        apple: '/fun-printing-printing-service-favicon.jpg',
+        icon: '/logo.png',
+        shortcut: '/logo.png',
+        apple: '/logo.png',
       },
     };
   }

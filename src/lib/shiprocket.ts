@@ -130,7 +130,7 @@ export async function createShiprocketOrder(input: ShiprocketOrderInput): Promis
                 new Date(input.orderDate).toTimeString().split(' ')[0],
             pickup_location: pickupLocation,
             channel_id: '',
-            comment: `FunPrinting Order #${input.orderId}`,
+            comment: `DocPrinter Order #${input.orderId}`,
             billing_customer_name: input.customerName.split(' ')[0] || input.customerName,
             billing_last_name: input.customerName.split(' ').slice(1).join(' ') || '',
             billing_address: input.address,

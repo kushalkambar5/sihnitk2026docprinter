@@ -15,6 +15,7 @@ export interface StorageProvider {
 // Import providers
 import { CloudinaryProvider } from './storage/cloudinary';
 import { OracleProvider } from './storage/oracle';
+import { LocalProvider } from './storage/local';
 
 // Re-export helper functions that are provider-agnostic
 export { getFileExtension, getMimeType } from './storage/utils';
@@ -36,6 +37,10 @@ function getStorageProvider(): StorageProvider {
       storageProvider = new OracleProvider();
       console.log('✅ Using Oracle Cloud Object Storage');
       break;
+    case 'local':
+      storageProvider = new LocalProvider();
+      console.log('✅ Using Local Storage');
+      break;
     case 'cloudinary':
     default:
       storageProvider = new CloudinaryProvider();
@@ -47,15 +52,21 @@ function getStorageProvider(): StorageProvider {
 }
 
 /**
- * Upload a file to the configured storage provider
+ * Upload a file to the configured storage provider, falling back to local storage if cloud provider fails
  */
 export const uploadFile = async (
   buffer: Buffer,
   folder: string = 'print-service',
   mimetype?: string
 ): Promise<string> => {
-  const provider = getStorageProvider();
-  return provider.uploadFile(buffer, folder, mimetype);
+  try {
+    const provider = getStorageProvider();
+    return await provider.uploadFile(buffer, folder, mimetype);
+  } catch (error: any) {
+    console.warn(`⚠️ Primary storage provider failed (${error?.message || error}). Falling back to local storage.`);
+    const localProvider = new LocalProvider();
+    return await localProvider.uploadFile(buffer, folder, mimetype);
+  }
 };
 
 /**

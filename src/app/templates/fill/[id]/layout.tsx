@@ -11,9 +11,9 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
     if (template && template.name) {
       return generateSEOMetadata({
-        title: `${template.name} - Printing Template | Fun Printing`,
+        title: `${template.name} - Printing Template | DocPrinter`,
         description: template.description || `Use the ${template.name} template to create professional documents. ${template.category} template available now.`,
-        keywords: `${template.name}, ${template.category} template, printing template, document template, fun printing`,
+        keywords: `${template.name}, ${template.category} template, printing template, document template, docprinter`,
         url: `/templates/fill/${id}`,
         type: 'product',
       });
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
   // Fallback metadata
   return generateSEOMetadata({
-    title: 'Template - Fun Printing',
+    title: 'Template - DocPrinter',
     description: 'Professional printing template for creating documents.',
     url: '/templates',
   });

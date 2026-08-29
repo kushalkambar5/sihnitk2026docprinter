@@ -380,7 +380,7 @@ export default function Home() {
             Don&apos;t Wait, Print Today!
           </h2>
           <p className="text-xl mb-8 text-gray-300">
-            Join thousands of students who trust Fun Printing for their printing service needs
+            Join thousands of students who trust DocPrinter for their printing service needs
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

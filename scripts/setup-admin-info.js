@@ -12,13 +12,13 @@ async function setupAdminInfo() {
 
     // Admin information data
     const adminInfoData = {
-      name: 'Fun Printing Service',
+      name: 'DocPrinter Service',
       email: 'adityapandey.dev.in@gmail.com',
       phone: '7060179070',
       website: 'https://adityapandey-dev.github.io',
       address: 'Laldath',
       city: 'Haldwani',
-      state: 'Uttarakhand', // Haldwani is in Uttarakhand
+      state: 'Uttarakhand',
       pincode: '263139',
       country: 'India',
       socialMedia: {
@@ -33,13 +33,13 @@ async function setupAdminInfo() {
         saturday: '9-5',
         sunday: 'Closed',
       },
-      description: 'Fun Printing Service offers professional printing services including color prints, B/W prints, binding, and document templates. Fast, reliable, and affordable printing solutions for college students and professionals.',
-      logo: 'https://www.google.com/imgres?q=printing&imgurl=https%3A%2F%2Fwww.studio22online.co.za%2Fwp-content%2Fuploads%2F2024%2F06%2Fprinter-with-picture-mountain-it-1024x585.jpg&imgrefurl=https%3A%2F%2Fwww.studio22online.co.za%2Fthe-art-of-printing-a-guide-for-photographers-and-artists%2F&docid=X2INixrC1emcwM&tbnid=E31MFFkAu3y8FM&vet=12ahUKEwiCtN6XwMGPAxVcdfUHHXufA24QM3oECBYQAA..i&w=1024&h=585&hcb=2&ved=2ahUKEwiCtN6XwMGPAxVcdfUHHXufA24QM3oECBYQAA',
-      favicon: 'https://www.google.com/imgres?q=printing&imgurl=https%3A%2F%2Fwww.studio22online.co.za%2Fwp-content%2Fuploads%2F2024%2F06%2Fprinter-with-picture-mountain-it-1024x585.jpg&imgrefurl=https%3A%2F%2Fwww.studio22online.co.za%2Fthe-art-of-printing-a-guide-for-photographers-and-artists%2F&docid=X2INixrC1emcwM&tbnid=E31MFFkAu3y8FM&vet=12ahUKEwiCtN6XwMGPAxVcdfUHHXufA24QM3oECBYQAA..i&w=1024&h=585&hcb=2&ved=2ahUKEwiCtN6XwMGPAxVcdfUHHXufA24QM3oECBYQAA',
-      seoTitle: 'Fun Printing - Professional Printing Services',
-      seoDescription: 'Fun Printing offers professional printing services including color prints, B/W prints, binding, and document templates.',
-      seoKeywords: 'fun printing, printing service, print shop, document printing',
-      ogImage: 'https://www.funprinting.store/og-image.jpg',
+      description: 'DocPrinter Service offers professional printing services including color prints, B/W prints, binding, and document templates. Fast, reliable, and affordable printing solutions for college students and professionals.',
+      logo: '/logo.png',
+      favicon: '/logo.png',
+      seoTitle: 'DocPrinter - Professional Printing Services',
+      seoDescription: 'DocPrinter offers professional printing services including color prints, B/W prints, binding, and document templates.',
+      seoKeywords: 'docprinter, printing service, print shop, document printing',
+      ogImage: '/logo.png',
       isActive: true,
     };
 

@@ -285,7 +285,7 @@ export default function VerifyOrderPage() {
       <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 max-w-md w-full border border-white/20">
         {/* Header */}
         <div className="text-center mb-6">
-          <h1 className="text-2xl font-bold text-white mb-1">🖨️ FunPrinting</h1>
+          <h1 className="text-2xl font-bold text-white mb-1">🖨️ DocPrinter</h1>
           <p className="text-white/60 text-sm">Order Verification</p>
         </div>
 
@@ -439,7 +439,7 @@ export default function VerifyOrderPage() {
         {/* Footer */}
         <div className="text-center mt-6">
           <p className="text-white/30 text-xs">
-            Powered by FunPrinting • Secure Order Verification
+            Powered by DocPrinter • Secure Order Verification
           </p>
         </div>
       </div>

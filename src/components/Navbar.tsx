@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import { useAdminInfo } from '@/hooks/useAdminInfo';
 import { useAuth } from '@/hooks/useAuth';
@@ -46,8 +47,16 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <Link href="/" className="flex-shrink-0">
-              <span className="text-2xl font-bold text-black">{adminInfo?.name || 'Fun Printing Store'}</span>
+            <Link href="/" className="flex items-center space-x-3 flex-shrink-0">
+              <Image
+                src="/logo.png"
+                alt="DocPrinter Logo"
+                width={36}
+                height={36}
+                className="w-9 h-9 object-contain"
+                priority
+              />
+              <span className="text-2xl font-bold text-black">{adminInfo?.name || 'DocPrinter'}</span>
             </Link>
           </div>
 

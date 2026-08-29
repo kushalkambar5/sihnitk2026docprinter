@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { generateMetadata as generateSEOMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: 'Return Policy - Fun Printing',
-  description: 'Read Fun Printing return policy. Learn about our return and exchange policies for printing services.',
+  title: 'Return Policy - DocPrinter',
+  description: 'Read DocPrinter return policy. Learn about our return and exchange policies for printing services.',
   keywords: 'return policy, printing returns, document returns',
   url: '/return-policy',
 });

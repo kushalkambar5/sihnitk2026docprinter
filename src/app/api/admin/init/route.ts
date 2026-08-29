@@ -19,15 +19,15 @@ export async function POST(_request: NextRequest) {
     
     // Create default admin data
     const defaultAdmin = new AdminInfo({
-      name: 'PrintService',
-      email: 'admin@printservice.com',
+      name: 'DocPrinter',
+      email: 'admin@docprinter.com',
       phone: '+91 98765 43210',
       address: 'College Campus',
       city: 'Your City',
       state: 'Your State',
       pincode: '123456',
       country: 'India',
-      website: 'https://printservice.com',
+      website: 'https://docprinter.store',
       socialMedia: {
         facebook: '',
         twitter: '',
@@ -45,8 +45,8 @@ export async function POST(_request: NextRequest) {
         sunday: 'Closed'
       },
       description: 'Your trusted printing partner for all academic needs. Fast, reliable, and affordable printing services for college students.',
-      logo: '',
-      favicon: '',
+      logo: '/logo.png',
+      favicon: '/logo.png',
       isActive: true
     });
     

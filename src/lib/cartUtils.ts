@@ -31,7 +31,8 @@ interface CartData {
     updatedAt: number;
 }
 
-const CART_KEY = 'funprinting_cart';
+const CART_KEY = 'docprinter_cart';
+const OLD_CART_KEY = 'funprinting_cart';
 
 /**
  * Get all cart items from localStorage
@@ -39,7 +40,10 @@ const CART_KEY = 'funprinting_cart';
 export function getCart(): CartItem[] {
     if (typeof window === 'undefined') return [];
     try {
-        const data = localStorage.getItem(CART_KEY);
+        let data = localStorage.getItem(CART_KEY);
+        if (!data) {
+            data = localStorage.getItem(OLD_CART_KEY);
+        }
         if (!data) return [];
         const parsed: CartData = JSON.parse(data);
         return parsed.items || [];

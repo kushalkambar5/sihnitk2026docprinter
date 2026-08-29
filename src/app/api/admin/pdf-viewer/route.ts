@@ -68,10 +68,11 @@ export async function GET(request: NextRequest) {
       console.log('📄 File Viewer: No orderId, detected file type from filename:', fileType);
     }
 
-    // Fetch the file from Cloudinary with better error handling
+    // Fetch the file with better error handling (handle relative URLs if stored locally)
+    const fetchUrl = pdfUrl.startsWith('/') ? new URL(pdfUrl, request.url).href : pdfUrl;
     let response: Response;
     try {
-      response = await fetch(pdfUrl, {
+      response = await fetch(fetchUrl, {
         method: 'GET',
         headers: {
           'Accept': '*/*',

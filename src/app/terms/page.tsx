@@ -19,14 +19,14 @@ export default function TermsPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">1. Acceptance of Terms</h2>
               <p className="text-gray-700 mb-4">
-                By accessing and using funPrinting services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
+                By accessing and using DocPrinter services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
               </p>
             </section>
 
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">2. Service Description</h2>
               <p className="text-gray-700 mb-4">
-                funPrinting provides printing services including but not limited to:
+                DocPrinter provides printing services including but not limited to:
               </p>
               <ul className="list-disc pl-6 text-gray-700 mb-4">
                 <li>Document printing (PDF, DOCX, JPG, JPEG, PNG)</li>
@@ -72,7 +72,7 @@ export default function TermsPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">6. Intellectual Property</h2>
               <p className="text-gray-700 mb-4">
-                Users retain ownership of their uploaded content. funPrinting does not claim ownership of user-generated content. Users are responsible for ensuring they have rights to print uploaded materials.
+                Users retain ownership of their uploaded content. DocPrinter does not claim ownership of user-generated content. Users are responsible for ensuring they have rights to print uploaded materials.
               </p>
             </section>
 
@@ -86,7 +86,7 @@ export default function TermsPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-900 mb-4">8. Limitation of Liability</h2>
               <p className="text-gray-700 mb-4">
-                funPrinting shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the service.
+                DocPrinter shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the service.
               </p>
             </section>
 
