@@ -28,7 +28,7 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/uuid": "^10.0.0",
     "@upstash/ratelimit": "^2.0.8",
-    "@upstash/redis": "^1.36.4",
+    "@upstash/redis": "^1.38.3",
     "bcryptjs": "^3.0.2",
     "cloudinary": "^2.7.0",
     "docx": "^9.5.1",
